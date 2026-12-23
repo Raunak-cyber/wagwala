@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Wagwala booking demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="demo.css"></head><body>
+<main><h1>Wagwala booking demo</h1>
+<p class="lead">Two websites and an admin panel sharing one set of data. Open them in separate tabs: a change in one shows up in the others.</p>
+<div class="grid three">
+<a class="card pick" href="client/index.html"><h2>Client site</h2><p>Add a dog, record vaccines, book a caretaker.</p></a>
+<a class="card pick" href="caretaker/index.html"><h2>Caretaker site</h2><p>Accept requests and see the dog’s details once confirmed.</p></a>
+<a class="card pick" href="admin/index.html"><h2>Admin panel</h2><p>See everyone’s photos, IDs, pets, vaccines and bookings.</p></a>
+</div>
+<p class="note">Every person, pet and document here is made up. Data stays in this browser only and there is no login, so do not enter real IDs.</p>
+<button class="btn ol" id="reset">Reset sample data</button> <span id="done" role="status"></span></main>
+<script src="data.js"></script><script>document.getElementById("reset").onclick=()=>{DB.reset();document.getElementById("done").textContent="Sample data restored."}</script></body></html>
